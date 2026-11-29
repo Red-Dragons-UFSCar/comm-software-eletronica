@@ -28,7 +28,7 @@ MAIN_CODE = False
 # (padrão da visão) ou regravar a placa. Não depende do slot na interface do RedSSL.
 # IDs que não estiverem aqui são ignorados (aparece um aviso no terminal).
 # Ex.: {10: 2, 11: 1, 2: 0} -> robô da visão 10 tem a placa gravada com ROBOT_ID_FIXO 2.
-MAPA_IDS = {10: 0, 11: 1, 2: 2}
+MAPA_IDS = {10: 0, 11: 1, 1: 2}
 
 # Mapeamento das rodas para os acionamentos: posição i -> conector SELM(i+1) do robô.
 # ORDEM: qual roda do software vai em cada posição ('fl', 'bl', 'br', 'fr')
