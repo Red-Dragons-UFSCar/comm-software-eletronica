@@ -136,6 +136,19 @@ def draw_button():
     indicator_color = GREEN if connected else RED
     pygame.draw.circle(screen, indicator_color, (button_rect.left - 20, button_rect.centery), 10)
 
+<<<<<<< HEAD
+=======
+
+imput_texts["linear_0"] = "1"
+imput_texts["angular_0"] = "5.0"
+imput_texts["linear_1"] = "1"
+imput_texts["angular_1"] = "5.0"
+imput_texts["linear_2"] = "1"
+imput_texts["angular_2"] = "5.0"
+imput_texts["comm_port"] = "10315"
+imput_texts["comm_ip"] = "localhost"
+
+>>>>>>> feat/cbr-2026
 def verify_is_number(value):
     try:
         return float(value)

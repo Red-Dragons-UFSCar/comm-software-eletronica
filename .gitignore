@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -14,4 +15,19 @@ ENV/
 .idea/
 *.swp
 *.swo
+=======
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Editores / sistema
+.vscode/
+.idea/
+*.swp
+>>>>>>> feat/cbr-2026
 .DS_Store
